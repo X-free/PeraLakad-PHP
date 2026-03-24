@@ -1,0 +1,6 @@
+framework module Pods_Pera_Lakad {
+  umbrella header "Pods-Pera Lakad-umbrella.h"
+
+  export *
+  module * { export * }
+}
